@@ -3,8 +3,8 @@
     "file": "assets/Articles-0FxM4WKq.css",
     "src": "_Articles-0FxM4WKq.css"
   },
-  "_Articles-B_5d032-.js": {
-    "file": "assets/Articles-B_5d032-.js",
+  "_Articles-1nxuAFj9.js": {
+    "file": "assets/Articles-1nxuAFj9.js",
     "name": "Articles",
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
@@ -30,13 +30,13 @@
       "assets/calculator-percent-DvXarIrE.webp"
     ]
   },
-  "_CopyButton-C4TRtJ8t.js": {
-    "file": "assets/CopyButton-C4TRtJ8t.js",
+  "_CopyButton-DKT-d4cx.js": {
+    "file": "assets/CopyButton-DKT-d4cx.js",
     "name": "CopyButton",
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html"
     ],
@@ -67,8 +67,8 @@
       "_react-vendor-DKdBMi_L.js"
     ]
   },
-  "_LanguageContext-DwfhEUE5.js": {
-    "file": "assets/LanguageContext-DwfhEUE5.js",
+  "_LanguageContext-8aq0aOwJ.js": {
+    "file": "assets/LanguageContext-8aq0aOwJ.js",
     "name": "LanguageContext",
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
@@ -80,21 +80,21 @@
       "src/locales/en.json"
     ]
   },
-  "_RelatedTools-DMW1n_06.css": {
-    "file": "assets/RelatedTools-DMW1n_06.css",
-    "src": "_RelatedTools-DMW1n_06.css"
-  },
-  "_RelatedTools-QKngVP9Y.js": {
-    "file": "assets/RelatedTools-QKngVP9Y.js",
+  "_RelatedTools-C0Q1wall.js": {
+    "file": "assets/RelatedTools-C0Q1wall.js",
     "name": "RelatedTools",
     "imports": [
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html"
     ],
     "css": [
       "assets/RelatedTools-DMW1n_06.css"
     ]
+  },
+  "_RelatedTools-DMW1n_06.css": {
+    "file": "assets/RelatedTools-DMW1n_06.css",
+    "src": "_RelatedTools-DMW1n_06.css"
   },
   "_ResultSection-3e27sVLX.js": {
     "file": "assets/ResultSection-3e27sVLX.js",
@@ -110,15 +110,11 @@
     "file": "assets/ResultSection-B4y399f9.css",
     "src": "_ResultSection-B4y399f9.css"
   },
-  "_ToolClusterLinks-B7QxkdsI.css": {
-    "file": "assets/ToolClusterLinks-B7QxkdsI.css",
-    "src": "_ToolClusterLinks-B7QxkdsI.css"
-  },
-  "_ToolClusterLinks-CUCQaMHr.js": {
-    "file": "assets/ToolClusterLinks-CUCQaMHr.js",
+  "_ToolClusterLinks-7I_Wa103.js": {
+    "file": "assets/ToolClusterLinks-7I_Wa103.js",
     "name": "ToolClusterLinks",
     "imports": [
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html"
     ],
@@ -126,13 +122,17 @@
       "assets/ToolClusterLinks-B7QxkdsI.css"
     ]
   },
-  "_ToolDescriptionSection-DFaCtTwd.js": {
-    "file": "assets/ToolDescriptionSection-DFaCtTwd.js",
+  "_ToolClusterLinks-B7QxkdsI.css": {
+    "file": "assets/ToolClusterLinks-B7QxkdsI.css",
+    "src": "_ToolClusterLinks-B7QxkdsI.css"
+  },
+  "_ToolDescriptionSection-CFZ9KuQ8.js": {
+    "file": "assets/ToolDescriptionSection-CFZ9KuQ8.js",
     "name": "ToolDescriptionSection",
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js"
     ],
     "css": [
@@ -143,13 +143,13 @@
     "file": "assets/ToolDescriptionSection-DZpbibqJ.css",
     "src": "_ToolDescriptionSection-DZpbibqJ.css"
   },
-  "_ToolPageShell-BB9_Aidr.js": {
-    "file": "assets/ToolPageShell-BB9_Aidr.js",
+  "_ToolPageShell-C_9Fu4Fa.js": {
+    "file": "assets/ToolPageShell-C_9Fu4Fa.js",
     "name": "ToolPageShell",
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html"
     ],
@@ -169,11 +169,11 @@
     "file": "assets/i18n-CArYEWHH.js",
     "name": "i18n"
   },
-  "_mathParser-DDF4rgww.js": {
-    "file": "assets/mathParser-DDF4rgww.js",
+  "_mathParser-O6xuoRrw.js": {
+    "file": "assets/mathParser-O6xuoRrw.js",
     "name": "mathParser",
     "imports": [
-      "_LanguageContext-DwfhEUE5.js"
+      "_LanguageContext-8aq0aOwJ.js"
     ],
     "dynamicImports": [
       "node_modules/expr-eval-fork/dist/index.mjs"
@@ -216,8 +216,8 @@
     "file": "assets/seoAudit-AJCS1hYZ.js",
     "name": "seoAudit"
   },
-  "_toolUsageTracking-C70pS3DH.js": {
-    "file": "assets/toolUsageTracking-C70pS3DH.js",
+  "_toolUsageTracking-CGoSV3C8.js": {
+    "file": "assets/toolUsageTracking-CGoSV3C8.js",
     "name": "toolUsageTracking",
     "imports": [
       "index.html"
@@ -231,15 +231,19 @@
       "_react-dom-vendor-BBV6OTrx.js"
     ]
   },
+  "_vatCalculator-B9oM3cEn.js": {
+    "file": "assets/vatCalculator-B9oM3cEn.js",
+    "name": "vatCalculator"
+  },
   "index.html": {
-    "file": "assets/index-Xb1ikO5M.js",
+    "file": "assets/index-DUR5I7SF.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js"
     ],
     "dynamicImports": [
@@ -538,16 +542,16 @@
     "src": "src/assets/qsen-bronze/qsen-premium-wide-background.webp"
   },
   "src/components/calculator/GraphPanel.jsx": {
-    "file": "assets/GraphPanel-DBPk_ExH.js",
+    "file": "assets/GraphPanel-DRS4GDMN.js",
     "name": "GraphPanel",
     "src": "src/components/calculator/GraphPanel.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
-      "_mathParser-DDF4rgww.js"
+      "_mathParser-O6xuoRrw.js"
     ]
   },
   "src/features/dota2/engine.js": {
@@ -560,50 +564,50 @@
     ]
   },
   "src/locales/en.json": {
-    "file": "assets/en-BxF_UIMb.js",
+    "file": "assets/en-Dvp3ct5-.js",
     "name": "en",
     "src": "src/locales/en.json",
     "isDynamicEntry": true
   },
   "src/locales/ru.json": {
-    "file": "assets/ru-BIm1jocz.js",
+    "file": "assets/ru-DNDvYtCq.js",
     "name": "ru",
     "src": "src/locales/ru.json",
     "isDynamicEntry": true
   },
   "src/pages/About.jsx": {
-    "file": "assets/About-CWZQ5E2k.js",
+    "file": "assets/About-Cvy5NsMn.js",
     "name": "About",
     "src": "src/pages/About.jsx",
     "isDynamicEntry": true,
     "imports": [
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js"
+      "_ToolPageShell-C_9Fu4Fa.js"
     ],
     "css": [
       "assets/About-BmqbbkZv.css"
     ]
   },
   "src/pages/AddresseeGenerator.jsx": {
-    "file": "assets/AddresseeGenerator-S1uo1Rm4.js",
+    "file": "assets/AddresseeGenerator-CfVVrEWA.js",
     "name": "AddresseeGenerator",
     "src": "src/pages/AddresseeGenerator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
       "_addresseeDocumentText-VcfpBw4z.js",
-      "_toolUsageTracking-C70pS3DH.js"
+      "_toolUsageTracking-CGoSV3C8.js"
     ],
     "dynamicImports": [
       "src/utils/addresseeDocxExport.js"
@@ -613,34 +617,34 @@
     ]
   },
   "src/pages/ArticlePage.jsx": {
-    "file": "assets/ArticlePage-BJTJUFMR.js",
+    "file": "assets/ArticlePage-D5hkLeUQ.js",
     "name": "ArticlePage",
     "src": "src/pages/ArticlePage.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_Articles-B_5d032-.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_Articles-1nxuAFj9.js",
       "src/pages/NotFound.jsx"
     ]
   },
   "src/pages/ArticlesIndex.jsx": {
-    "file": "assets/ArticlesIndex-D--udQRP.js",
+    "file": "assets/ArticlesIndex-B6y5oXAZ.js",
     "name": "ArticlesIndex",
     "src": "src/pages/ArticlesIndex.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_Articles-B_5d032-.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_Articles-1nxuAFj9.js",
       "src/pages/NotFound.jsx"
     ],
     "assets": [
@@ -648,20 +652,20 @@
     ]
   },
   "src/pages/Calculator.jsx": {
-    "file": "assets/Calculator-DdHp5Tv1.js",
+    "file": "assets/Calculator-c_OXODq-.js",
     "name": "Calculator",
     "src": "src/pages/Calculator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_mathParser-DDF4rgww.js",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js"
+      "_mathParser-O6xuoRrw.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js"
     ],
     "dynamicImports": [
       "src/components/calculator/GraphPanel.jsx"
@@ -671,38 +675,38 @@
     ]
   },
   "src/pages/CompoundInterest.jsx": {
-    "file": "assets/CompoundInterest-DEGbG0vQ.js",
+    "file": "assets/CompoundInterest-ZlyCesP3.js",
     "name": "CompoundInterest",
     "src": "src/pages/CompoundInterest.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_numberInput-DPFJQ-DG.js"
     ]
   },
   "src/pages/DateDifferenceCalculator.jsx": {
-    "file": "assets/DateDifferenceCalculator-DrP0VKDw.js",
+    "file": "assets/DateDifferenceCalculator-CJpAO4B8.js",
     "name": "DateDifferenceCalculator",
     "src": "src/pages/DateDifferenceCalculator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js"
     ],
     "css": [
@@ -710,18 +714,18 @@
     ]
   },
   "src/pages/Dota2Analyzer.jsx": {
-    "file": "assets/Dota2Analyzer-ueV5sfTJ.js",
+    "file": "assets/Dota2Analyzer-DSn6Ryv0.js",
     "name": "Dota2Analyzer",
     "src": "src/pages/Dota2Analyzer.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
       "_i18n-CArYEWHH.js",
-      "_ToolPageShell-BB9_Aidr.js"
+      "_ToolPageShell-C_9Fu4Fa.js"
     ],
     "dynamicImports": [
       "src/features/dota2/engine.js"
@@ -731,17 +735,17 @@
     ]
   },
   "src/pages/Feedback.jsx": {
-    "file": "assets/Feedback-DrD9qo30.js",
+    "file": "assets/Feedback-a8GfdVTL.js",
     "name": "Feedback",
     "src": "src/pages/Feedback.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
       "_InlineSpinner-B1uBbeNW.js",
       "_useAsyncRequest-BZ3LGOpi.js"
     ],
@@ -750,74 +754,74 @@
     ]
   },
   "src/pages/MetaTagsGenerator.jsx": {
-    "file": "assets/MetaTagsGenerator-BfuZ8IWS.js",
+    "file": "assets/MetaTagsGenerator-2t-fQ_y7.js",
     "name": "MetaTagsGenerator",
     "src": "src/pages/MetaTagsGenerator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js"
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js"
     ]
   },
   "src/pages/NotFound.jsx": {
-    "file": "assets/NotFound-B62ut3dr.js",
+    "file": "assets/NotFound-CwOwiv2K.js",
     "name": "NotFound",
     "src": "src/pages/NotFound.jsx",
     "isDynamicEntry": true,
     "imports": [
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_RelatedTools-QKngVP9Y.js"
+      "_RelatedTools-C0Q1wall.js"
     ],
     "css": [
       "assets/NotFound-CussQEhH.css"
     ]
   },
   "src/pages/NumberToWords.jsx": {
-    "file": "assets/NumberToWords-CUBzHkQI.js",
+    "file": "assets/NumberToWords-aEIPwOAj.js",
     "name": "NumberToWords",
     "src": "src/pages/NumberToWords.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
-      "_numberInput-DPFJQ-DG.js"
+      "_vatCalculator-B9oM3cEn.js"
     ],
     "css": [
       "assets/NumberToWords-DVkSCqf3.css"
     ]
   },
   "src/pages/PasswordGenerator.jsx": {
-    "file": "assets/PasswordGenerator-BZYkCvYV.js",
+    "file": "assets/PasswordGenerator-BYahX55r.js",
     "name": "PasswordGenerator",
     "src": "src/pages/PasswordGenerator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js"
     ],
     "css": [
@@ -825,39 +829,39 @@
     ]
   },
   "src/pages/Privacy.jsx": {
-    "file": "assets/Privacy-DNytb6Pq.js",
+    "file": "assets/Privacy-CdtAnJJl.js",
     "name": "Privacy",
     "src": "src/pages/Privacy.jsx",
     "isDynamicEntry": true,
     "imports": [
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js"
+      "_ToolPageShell-C_9Fu4Fa.js"
     ],
     "css": [
       "assets/Privacy-D9VV5q11.css"
     ]
   },
   "src/pages/QRCodeGenerator.jsx": {
-    "file": "assets/QRCodeGenerator-DPWsv8ZI.js",
+    "file": "assets/QRCodeGenerator-BdrMUsWx.js",
     "name": "QRCodeGenerator",
     "src": "src/pages/QRCodeGenerator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
-      "_toolUsageTracking-C70pS3DH.js",
+      "_toolUsageTracking-CGoSV3C8.js",
       "_InlineSpinner-B1uBbeNW.js",
       "_useAsyncRequest-BZ3LGOpi.js",
-      "_ToolClusterLinks-CUCQaMHr.js",
+      "_ToolClusterLinks-7I_Wa103.js",
       "_CustomSelect-eFJBL8Gp.js",
       "_qrCodeRenderer-DWyVKsNC.js"
     ],
@@ -870,21 +874,21 @@
     ]
   },
   "src/pages/RandomNumber.jsx": {
-    "file": "assets/RandomNumber-DjPuXo58.js",
+    "file": "assets/RandomNumber-_qDPC6qk.js",
     "name": "RandomNumber",
     "src": "src/pages/RandomNumber.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
-      "_toolUsageTracking-C70pS3DH.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
+      "_toolUsageTracking-CGoSV3C8.js",
       "_numberInput-DPFJQ-DG.js",
       "_CustomSelect-eFJBL8Gp.js"
     ],
@@ -893,19 +897,19 @@
     ]
   },
   "src/pages/SEOAudit.jsx": {
-    "file": "assets/SEOAudit-CemQDPzs.js",
+    "file": "assets/SEOAudit-asK-tFQn.js",
     "name": "SEOAudit",
     "src": "src/pages/SEOAudit.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
       "_InlineSpinner-B1uBbeNW.js",
       "_seoAudit-AJCS1hYZ.js"
@@ -915,19 +919,19 @@
     ]
   },
   "src/pages/SEOAuditPro.jsx": {
-    "file": "assets/SEOAuditPro-DBkLuO1d.js",
+    "file": "assets/SEOAuditPro-BkcB13cP.js",
     "name": "SEOAuditPro",
     "src": "src/pages/SEOAuditPro.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
       "_InlineSpinner-B1uBbeNW.js",
       "_useAsyncRequest-BZ3LGOpi.js",
@@ -938,19 +942,19 @@
     ]
   },
   "src/pages/SalaryCalculator.jsx": {
-    "file": "assets/SalaryCalculator-5xbaBhh5.js",
+    "file": "assets/SalaryCalculator-D1d3fTzN.js",
     "name": "SalaryCalculator",
     "src": "src/pages/SalaryCalculator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js"
     ],
     "css": [
@@ -958,56 +962,56 @@
     ]
   },
   "src/pages/SearchResults.jsx": {
-    "file": "assets/SearchResults-DzZaVWUS.js",
+    "file": "assets/SearchResults-CV0FzX06.js",
     "name": "SearchResults",
     "src": "src/pages/SearchResults.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js"
+      "_ToolPageShell-C_9Fu4Fa.js"
     ],
     "css": [
       "assets/SearchResults-P66UhrGR.css"
     ]
   },
   "src/pages/Terms.jsx": {
-    "file": "assets/Terms-BjoVCDz3.js",
+    "file": "assets/Terms-DAsx_CJU.js",
     "name": "Terms",
     "src": "src/pages/Terms.jsx",
     "isDynamicEntry": true,
     "imports": [
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js"
+      "_ToolPageShell-C_9Fu4Fa.js"
     ],
     "css": [
       "assets/Terms-CRWIHEY2.css"
     ]
   },
   "src/pages/URLShortener.jsx": {
-    "file": "assets/URLShortener-D7F7jgSg.js",
+    "file": "assets/URLShortener-BvtKcivs.js",
     "name": "URLShortener",
     "src": "src/pages/URLShortener.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
       "_InlineSpinner-B1uBbeNW.js",
       "_useAsyncRequest-BZ3LGOpi.js",
-      "_ToolClusterLinks-CUCQaMHr.js",
+      "_ToolClusterLinks-7I_Wa103.js",
       "_qrCodeRenderer-DWyVKsNC.js"
     ],
     "dynamicImports": [
@@ -1018,43 +1022,43 @@
     ]
   },
   "src/pages/UTMGenerator.jsx": {
-    "file": "assets/UTMGenerator-IuN-jkFF.js",
+    "file": "assets/UTMGenerator-BE8rWWRU.js",
     "name": "UTMGenerator",
     "src": "src/pages/UTMGenerator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
       "_ResultSection-3e27sVLX.js",
-      "_toolUsageTracking-C70pS3DH.js",
-      "_ToolClusterLinks-CUCQaMHr.js"
+      "_toolUsageTracking-CGoSV3C8.js",
+      "_ToolClusterLinks-7I_Wa103.js"
     ],
     "css": [
       "assets/UTMGenerator-BGTrzMYa.css"
     ]
   },
   "src/pages/VATCalculator.jsx": {
-    "file": "assets/VATCalculator-CjOOvjzD.js",
+    "file": "assets/VATCalculator-BLtPakV7.js",
     "name": "VATCalculator",
     "src": "src/pages/VATCalculator.jsx",
     "isDynamicEntry": true,
     "imports": [
       "_rolldown-runtime-aKtaBQYM.js",
       "_react-dom-vendor-BBV6OTrx.js",
-      "_LanguageContext-DwfhEUE5.js",
+      "_LanguageContext-8aq0aOwJ.js",
       "_react-vendor-DKdBMi_L.js",
       "index.html",
-      "_ToolPageShell-BB9_Aidr.js",
-      "_CopyButton-C4TRtJ8t.js",
-      "_RelatedTools-QKngVP9Y.js",
-      "_ToolDescriptionSection-DFaCtTwd.js",
-      "_numberInput-DPFJQ-DG.js"
+      "_ToolPageShell-C_9Fu4Fa.js",
+      "_CopyButton-DKT-d4cx.js",
+      "_RelatedTools-C0Q1wall.js",
+      "_ToolDescriptionSection-CFZ9KuQ8.js",
+      "_vatCalculator-B9oM3cEn.js"
     ]
   },
   "src/utils/addresseeDocxExport.js": {
