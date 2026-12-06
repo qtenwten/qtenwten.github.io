@@ -273,22 +273,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://qsen.ru/ru/dota2/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/dota2/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/dota2/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qsen.ru/ru/dota2/" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://qsen.ru/en/dota2/</loc>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/dota2/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/dota2/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://qsen.ru/ru/dota2/" />
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://qsen.ru/ru/feedback/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/feedback/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/feedback/" />
