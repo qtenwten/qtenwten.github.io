@@ -369,6 +369,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/articles/equipment-savings-plan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/" />
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qsen.ru/en/articles/equipment-savings-plan/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/articles/equipment-savings-plan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/" />
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://qsen.ru/ru/articles/sravnit-vklady-s-popolneniem/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/articles/sravnit-vklady-s-popolneniem/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/articles/compare-deposits-with-contributions/" />
