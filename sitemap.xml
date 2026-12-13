@@ -369,6 +369,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://qsen.ru/ru/articles/plan-nakopleniy-na-pokupku/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/articles/plan-nakopleniy-na-pokupku/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/articles/purchase-savings-plan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qsen.ru/ru/articles/plan-nakopleniy-na-pokupku/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qsen.ru/en/articles/purchase-savings-plan/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/articles/plan-nakopleniy-na-pokupku/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/articles/purchase-savings-plan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://qsen.ru/ru/articles/plan-nakopleniy-na-pokupku/" />
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://qsen.ru/ru/articles/kak-nakopit-na-oborudovanie/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://qsen.ru/en/articles/equipment-savings-plan/" />
